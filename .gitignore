@@ -1,0 +1,13 @@
+# Strictly exclude large rendered video masters & archives
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.zip
+
+# Python / OS temp files
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
